@@ -1,0 +1,5 @@
+%PDF-1.7
+%MagicRepair test PDF document
+1 0 obj
+<< /Type /Catalog >>
+endobj

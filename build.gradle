@@ -1,0 +1,98 @@
+plugins {
+    id 'java'
+    id 'application'
+    id 'com.github.johnrengelman.shadow' version '8.1.1'
+}
+
+group = 'ru.sut.magicrepair'
+version = '1.0.0'
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_16
+    targetCompatibility = JavaVersion.VERSION_16
+}
+
+repositories {
+    mavenCentral()
+}
+
+def javafxVersion = '17.0.10'
+def log4jVersion = '2.22.1'
+def junitVersion = '5.10.2'
+def osName = System.getProperty('os.name').toLowerCase()
+def javafxPlatform = osName.contains('win') ? 'win' : (osName.contains('mac') ? 'mac' : 'linux')
+
+dependencies {
+    // JSON serialization for the magic-byte signature database
+    implementation 'com.google.code.gson:gson:2.10.1'
+
+    // Log4j2 logging (console + rolling/file appender)
+    implementation "org.apache.logging.log4j:log4j-api:${log4jVersion}"
+    implementation "org.apache.logging.log4j:log4j-core:${log4jVersion}"
+
+    // JavaFX GUI modules (platform-specific native libs included for fat JAR)
+    implementation "org.openjfx:javafx-base:${javafxVersion}:${javafxPlatform}"
+    implementation "org.openjfx:javafx-graphics:${javafxVersion}:${javafxPlatform}"
+    implementation "org.openjfx:javafx-controls:${javafxVersion}:${javafxPlatform}"
+
+    // JUnit 5 for unit testing
+    testImplementation "org.junit.jupiter:junit-jupiter-api:${junitVersion}"
+    testImplementation "org.junit.jupiter:junit-jupiter-params:${junitVersion}"
+    testRuntimeOnly "org.junit.jupiter:junit-jupiter-engine:${junitVersion}"
+}
+
+application {
+    mainClass = 'ru.sut.magicrepair.Launcher'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+    testLogging {
+        events 'passed', 'skipped', 'failed'
+        showStandardStreams = false
+    }
+}
+
+tasks.named('javadoc') {
+    options.encoding = 'UTF-8'
+    options.charSet = 'UTF-8'
+    options.docEncoding = 'UTF-8'
+    options.author = true
+    options.version = true
+    options.addStringOption('Xdoclint:none', '-quiet')
+    title = 'MagicRepair — Документация API (JavaDoc)'
+}
+
+tasks.named('jar') {
+    manifest {
+        attributes(
+                'Main-Class': 'ru.sut.magicrepair.Launcher',
+                'Implementation-Title': 'MagicRepair',
+                'Implementation-Version': project.version
+        )
+    }
+}
+
+tasks.named('shadowJar') {
+    archiveBaseName.set('MagicRepair')
+    archiveClassifier.set('all')
+    archiveVersion.set(project.version.toString())
+    mergeServiceFiles()
+    transform(com.github.jengelman.gradle.plugins.shadow.transformers.Log4j2PluginsCacheFileTransformer)
+    manifest {
+        attributes(
+                'Main-Class': 'ru.sut.magicrepair.Launcher',
+                'Implementation-Title': 'MagicRepair',
+                'Implementation-Version': project.version,
+                'Multi-Release': 'true'
+        )
+    }
+}
+
+tasks.named('build') {
+    dependsOn tasks.named('shadowJar')
+}
