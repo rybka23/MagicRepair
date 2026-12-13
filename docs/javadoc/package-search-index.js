@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.sut.magicrepair"},{"l":"ru.sut.magicrepair.cli"},{"l":"ru.sut.magicrepair.db"},{"l":"ru.sut.magicrepair.gui"},{"l":"ru.sut.magicrepair.model"},{"l":"ru.sut.magicrepair.service"},{"l":"ru.sut.magicrepair.util"}];updateSearchResults();

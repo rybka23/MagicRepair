@@ -1,0 +1,13 @@
+.gradle/
+build/
+bin/
+logs/
+.idea/
+*.iml
+out/
+custom-signatures.json
+*.class
+*.log
+Подготовка_к_защите.md
+Разбор_кода_построчно.md
+*.docx

@@ -1,0 +1,508 @@
+[
+  {
+    "id": "png",
+    "name": "PNG Image",
+    "extension": "png",
+    "mimeType": "image/png",
+    "category": "Изображения",
+    "magicHex": "89 50 4E 47 0D 0A 1A 0A",
+    "offset": 0,
+    "description": "Растровое изображение Portable Network Graphics"
+  },
+  {
+    "id": "jpg",
+    "name": "JPEG Image",
+    "extension": "jpg",
+    "mimeType": "image/jpeg",
+    "category": "Изображения",
+    "magicHex": "FF D8 FF",
+    "offset": 0,
+    "description": "Растровое изображение JPEG / JFIF / Exif"
+  },
+  {
+    "id": "gif89a",
+    "name": "GIF Image (89a)",
+    "extension": "gif",
+    "mimeType": "image/gif",
+    "category": "Изображения",
+    "magicHex": "47 49 46 38 39 61",
+    "offset": 0,
+    "description": "Анимированное или статичное изображение GIF89a"
+  },
+  {
+    "id": "gif87a",
+    "name": "GIF Image (87a)",
+    "extension": "gif",
+    "mimeType": "image/gif",
+    "category": "Изображения",
+    "magicHex": "47 49 46 38 37 61",
+    "offset": 0,
+    "description": "Изображение формата GIF87a"
+  },
+  {
+    "id": "bmp",
+    "name": "BMP Image",
+    "extension": "bmp",
+    "mimeType": "image/bmp",
+    "category": "Изображения",
+    "magicHex": "42 4D",
+    "offset": 0,
+    "description": "Растровое изображение Windows Bitmap (BMP)"
+  },
+  {
+    "id": "webp",
+    "name": "WebP Image",
+    "extension": "webp",
+    "mimeType": "image/webp",
+    "category": "Изображения",
+    "magicHex": "52 49 46 46",
+    "offset": 0,
+    "secondaryHex": "57 45 42 50",
+    "secondaryOffset": 8,
+    "description": "Изображение формата WebP на базе контейнера RIFF"
+  },
+  {
+    "id": "tiff_le",
+    "name": "TIFF Image (Little-Endian)",
+    "extension": "tif",
+    "mimeType": "image/tiff",
+    "category": "Изображения",
+    "magicHex": "49 49 2A 00",
+    "offset": 0,
+    "description": "Изображение Tagged Image File Format (Intel byte order)"
+  },
+  {
+    "id": "tiff_be",
+    "name": "TIFF Image (Big-Endian)",
+    "extension": "tif",
+    "mimeType": "image/tiff",
+    "category": "Изображения",
+    "magicHex": "4D 4D 00 2A",
+    "offset": 0,
+    "description": "Изображение Tagged Image File Format (Motorola byte order)"
+  },
+  {
+    "id": "ico",
+    "name": "Windows Icon",
+    "extension": "ico",
+    "mimeType": "image/x-icon",
+    "category": "Изображения",
+    "magicHex": "00 00 01 00",
+    "offset": 0,
+    "description": "Файл значка Windows Icon"
+  },
+  {
+    "id": "psd",
+    "name": "Adobe Photoshop Document",
+    "extension": "psd",
+    "mimeType": "image/vnd.adobe.photoshop",
+    "category": "Изображения",
+    "magicHex": "38 42 50 53",
+    "offset": 0,
+    "description": "Проект графического редактора Adobe Photoshop"
+  },
+  {
+    "id": "heic",
+    "name": "HEIC Image",
+    "extension": "heic",
+    "mimeType": "image/heic",
+    "category": "Изображения",
+    "magicHex": "66 74 79 70 68 65 69 63",
+    "offset": 4,
+    "description": "Высокоэффективное изображение HEIC (ISO BMFF)"
+  },
+  {
+    "id": "pdf",
+    "name": "PDF Document",
+    "extension": "pdf",
+    "mimeType": "application/pdf",
+    "category": "Документы",
+    "magicHex": "25 50 44 46 2D",
+    "offset": 0,
+    "description": "Электронный документ Portable Document Format"
+  },
+  {
+    "id": "rtf",
+    "name": "Rich Text Format",
+    "extension": "rtf",
+    "mimeType": "application/rtf",
+    "category": "Документы",
+    "magicHex": "7B 5C 72 74 66 31",
+    "offset": 0,
+    "description": "Форматированный текстовый документ RTF"
+  },
+  {
+    "id": "ole2",
+    "name": "Microsoft Office Legacy (DOC/XLS/PPT)",
+    "extension": "doc",
+    "mimeType": "application/msword",
+    "category": "Документы",
+    "magicHex": "D0 CF 11 E0 A1 B1 1A E1",
+    "offset": 0,
+    "description": "Составной бинарный документ Microsoft OLE2 (DOC/XLS/PPT/MSG)"
+  },
+  {
+    "id": "ps",
+    "name": "PostScript Document",
+    "extension": "ps",
+    "mimeType": "application/postscript",
+    "category": "Документы",
+    "magicHex": "25 21 50 53",
+    "offset": 0,
+    "description": "Документ языка описания страниц PostScript"
+  },
+  {
+    "id": "djvu",
+    "name": "DjVu Document",
+    "extension": "djvu",
+    "mimeType": "image/vnd.djvu",
+    "category": "Документы",
+    "magicHex": "41 54 26 54 46 4F 52 4D",
+    "offset": 0,
+    "description": "Сканированный документ формата DjVu"
+  },
+  {
+    "id": "zip",
+    "name": "ZIP Archive / Container",
+    "extension": "zip",
+    "mimeType": "application/zip",
+    "category": "Архивы",
+    "magicHex": "50 4B 03 04",
+    "offset": 0,
+    "description": "Архив ZIP или контейнер OOXML/JAR/APK/EPUB"
+  },
+  {
+    "id": "zip_empty",
+    "name": "ZIP Archive (Empty)",
+    "extension": "zip",
+    "mimeType": "application/zip",
+    "category": "Архивы",
+    "magicHex": "50 4B 05 06",
+    "offset": 0,
+    "description": "Пустой архив ZIP"
+  },
+  {
+    "id": "rar5",
+    "name": "RAR5 Archive",
+    "extension": "rar",
+    "mimeType": "application/vnd.rar",
+    "category": "Архивы",
+    "magicHex": "52 61 72 21 1A 07 01 00",
+    "offset": 0,
+    "description": "Архив RAR версии 5.0 и выше"
+  },
+  {
+    "id": "rar4",
+    "name": "RAR Archive (v1.5-v4)",
+    "extension": "rar",
+    "mimeType": "application/vnd.rar",
+    "category": "Архивы",
+    "magicHex": "52 61 72 21 1A 07 00",
+    "offset": 0,
+    "description": "Архив RAR версий 1.5–4.x"
+  },
+  {
+    "id": "7z",
+    "name": "7-Zip Archive",
+    "extension": "7z",
+    "mimeType": "application/x-7z-compressed",
+    "category": "Архивы",
+    "magicHex": "37 7A BC AF 27 1C",
+    "offset": 0,
+    "description": "Архив формата 7-Zip"
+  },
+  {
+    "id": "gzip",
+    "name": "GZIP Compressed File",
+    "extension": "gz",
+    "mimeType": "application/gzip",
+    "category": "Архивы",
+    "magicHex": "1F 8B 08",
+    "offset": 0,
+    "description": "Файл, сжатый алгоритмом GNU GZIP"
+  },
+  {
+    "id": "bzip2",
+    "name": "BZIP2 Compressed File",
+    "extension": "bz2",
+    "mimeType": "application/x-bzip2",
+    "category": "Архивы",
+    "magicHex": "42 5A 68",
+    "offset": 0,
+    "description": "Файл, сжатый алгоритмом BZIP2"
+  },
+  {
+    "id": "xz",
+    "name": "XZ Compressed File",
+    "extension": "xz",
+    "mimeType": "application/x-xz",
+    "category": "Архивы",
+    "magicHex": "FD 37 7A 58 5A 00",
+    "offset": 0,
+    "description": "Файл, сжатый алгоритмом XZ (LZMA2)"
+  },
+  {
+    "id": "tar",
+    "name": "TAR Archive (POSIX ustar)",
+    "extension": "tar",
+    "mimeType": "application/x-tar",
+    "category": "Архивы",
+    "magicHex": "75 73 74 61 72",
+    "offset": 257,
+    "description": "Архив POSIX TAR (сигнатура ustar по смещению 257)"
+  },
+  {
+    "id": "zstd",
+    "name": "Zstandard Archive",
+    "extension": "zst",
+    "mimeType": "application/zstd",
+    "category": "Архивы",
+    "magicHex": "28 B5 2F FD",
+    "offset": 0,
+    "description": "Файл, сжатый алгоритмом Zstandard"
+  },
+  {
+    "id": "cab",
+    "name": "Microsoft Cabinet Archive",
+    "extension": "cab",
+    "mimeType": "application/vnd.ms-cab-compressed",
+    "category": "Архивы",
+    "magicHex": "4D 53 43 46",
+    "offset": 0,
+    "description": "Установочный архив Microsoft Cabinet"
+  },
+  {
+    "id": "mp3_id3",
+    "name": "MP3 Audio (ID3v2)",
+    "extension": "mp3",
+    "mimeType": "audio/mpeg",
+    "category": "Аудио",
+    "magicHex": "49 44 33",
+    "offset": 0,
+    "description": "Аудиофайл MP3 с заголовком метаданных ID3v2"
+  },
+  {
+    "id": "mp3_frame",
+    "name": "MP3 Audio (Raw MPEG Frame)",
+    "extension": "mp3",
+    "mimeType": "audio/mpeg",
+    "category": "Аудио",
+    "magicHex": "FF FB",
+    "offset": 0,
+    "description": "Аудиофайл MPEG-1 Layer 3 без тега ID3v2"
+  },
+  {
+    "id": "wav",
+    "name": "WAV Audio",
+    "extension": "wav",
+    "mimeType": "audio/wav",
+    "category": "Аудио",
+    "magicHex": "52 49 46 46",
+    "offset": 0,
+    "secondaryHex": "57 41 56 45",
+    "secondaryOffset": 8,
+    "description": "Несжатый аудиофайл Waveform Audio (RIFF WAVE)"
+  },
+  {
+    "id": "flac",
+    "name": "FLAC Audio",
+    "extension": "flac",
+    "mimeType": "audio/flac",
+    "category": "Аудио",
+    "magicHex": "66 4C 61 43",
+    "offset": 0,
+    "description": "Аудиофайл без потерь Free Lossless Audio Codec"
+  },
+  {
+    "id": "ogg",
+    "name": "OGG Media",
+    "extension": "ogg",
+    "mimeType": "audio/ogg",
+    "category": "Аудио",
+    "magicHex": "4F 67 67 53",
+    "offset": 0,
+    "description": "Медиаконтейнер Ogg (Vorbis / Opus)"
+  },
+  {
+    "id": "midi",
+    "name": "MIDI Audio",
+    "extension": "mid",
+    "mimeType": "audio/midi",
+    "category": "Аудио",
+    "magicHex": "4D 54 68 64",
+    "offset": 0,
+    "description": "Музыкальный файл Musical Instrument Digital Interface"
+  },
+  {
+    "id": "mp4_isom",
+    "name": "MP4 Video (ISO Base Media)",
+    "extension": "mp4",
+    "mimeType": "video/mp4",
+    "category": "Видео",
+    "magicHex": "66 74 79 70 69 73 6F 6D",
+    "offset": 4,
+    "description": "Видеофайл MPEG-4 (бренд isom)"
+  },
+  {
+    "id": "mp4_mp42",
+    "name": "MP4 Video (MP42)",
+    "extension": "mp4",
+    "mimeType": "video/mp4",
+    "category": "Видео",
+    "magicHex": "66 74 79 70 6D 70 34 32",
+    "offset": 4,
+    "description": "Видеофайл MPEG-4 v2 (бренд mp42)"
+  },
+  {
+    "id": "mp4_generic",
+    "name": "MP4 / M4A Container",
+    "extension": "mp4",
+    "mimeType": "video/mp4",
+    "category": "Видео",
+    "magicHex": "66 74 79 70",
+    "offset": 4,
+    "description": "Медиаконтейнер ISO Base Media (MP4/M4V/M4A)"
+  },
+  {
+    "id": "avi",
+    "name": "AVI Video",
+    "extension": "avi",
+    "mimeType": "video/x-msvideo",
+    "category": "Видео",
+    "magicHex": "52 49 46 46",
+    "offset": 0,
+    "secondaryHex": "41 56 49 20",
+    "secondaryOffset": 8,
+    "description": "Видеофайл Audio Video Interleave (RIFF AVI)"
+  },
+  {
+    "id": "mkv",
+    "name": "Matroska / WebM Video",
+    "extension": "mkv",
+    "mimeType": "video/x-matroska",
+    "category": "Видео",
+    "magicHex": "1A 45 DF A3",
+    "offset": 0,
+    "description": "Видеоконтейнер Matroska (MKV) / WebM (EBML)"
+  },
+  {
+    "id": "flv",
+    "name": "Flash Video",
+    "extension": "flv",
+    "mimeType": "video/x-flv",
+    "category": "Видео",
+    "magicHex": "46 4C 56 01",
+    "offset": 0,
+    "description": "Видеофайл Adobe Flash Video"
+  },
+  {
+    "id": "exe",
+    "name": "Windows PE Executable (EXE/DLL)",
+    "extension": "exe",
+    "mimeType": "application/vnd.microsoft.portable-executable",
+    "category": "Исполняемые",
+    "magicHex": "4D 5A",
+    "offset": 0,
+    "description": "Исполняемый файл или библиотека Windows DOS/PE (MZ)"
+  },
+  {
+    "id": "elf",
+    "name": "Linux ELF Executable",
+    "extension": "elf",
+    "mimeType": "application/x-executable",
+    "category": "Исполняемые",
+    "magicHex": "7F 45 4C 46",
+    "offset": 0,
+    "description": "Исполняемый файл или библиотека UNIX/Linux ELF"
+  },
+  {
+    "id": "class",
+    "name": "Java Class Bytecode",
+    "extension": "class",
+    "mimeType": "application/java-vm",
+    "category": "Исполняемые",
+    "magicHex": "CA FE BA BE",
+    "offset": 0,
+    "description": "Скомпилированный байт-код виртуальной машины Java"
+  },
+  {
+    "id": "wasm",
+    "name": "WebAssembly Binary",
+    "extension": "wasm",
+    "mimeType": "application/wasm",
+    "category": "Исполняемые",
+    "magicHex": "00 61 73 6D",
+    "offset": 0,
+    "description": "Бинарный модуль WebAssembly"
+  },
+  {
+    "id": "dex",
+    "name": "Android Dalvik Executable",
+    "extension": "dex",
+    "mimeType": "application/octet-stream",
+    "category": "Исполняемые",
+    "magicHex": "64 65 78 0A 30 33",
+    "offset": 0,
+    "description": "Исполняемый байт-код Android Dalvik/ART"
+  },
+  {
+    "id": "sqlite",
+    "name": "SQLite 3 Database",
+    "extension": "sqlite",
+    "mimeType": "application/vnd.sqlite3",
+    "category": "Базы данных",
+    "magicHex": "53 51 4C 69 74 65 20 66 6F 72 6D 61 74 20 33 00",
+    "offset": 0,
+    "description": "Файл реляционной базы данных SQLite версии 3"
+  },
+  {
+    "id": "pcap",
+    "name": "PCAP Network Capture",
+    "extension": "pcap",
+    "mimeType": "application/vnd.tcpdump.pcap",
+    "category": "Сетевые и системные",
+    "magicHex": "D4 C3 B2 A1",
+    "offset": 0,
+    "description": "Дамп сетевого трафика libpcap / Wireshark (Little-Endian)"
+  },
+  {
+    "id": "pcapng",
+    "name": "PCAPNG Network Capture",
+    "extension": "pcapng",
+    "mimeType": "application/x-pcapng",
+    "category": "Сетевые и системные",
+    "magicHex": "0A 0D 0D 0A",
+    "offset": 0,
+    "description": "Дамп сетевого трафика PCAP Next Generation"
+  },
+  {
+    "id": "ttf",
+    "name": "TrueType Font",
+    "extension": "ttf",
+    "mimeType": "font/ttf",
+    "category": "Шрифты",
+    "magicHex": "00 01 00 00 00",
+    "offset": 0,
+    "description": "Векторный шрифт TrueType"
+  },
+  {
+    "id": "woff2",
+    "name": "WOFF2 Web Font",
+    "extension": "woff2",
+    "mimeType": "font/woff2",
+    "category": "Шрифты",
+    "magicHex": "77 4F 46 32",
+    "offset": 0,
+    "description": "Веб-шрифт Web Open Font Format 2.0"
+  },
+  {
+    "id": "xml",
+    "name": "XML Document",
+    "extension": "xml",
+    "mimeType": "application/xml",
+    "category": "Текст и веб",
+    "magicHex": "3C 3F 78 6D 6C 20",
+    "offset": 0,
+    "description": "Текстовый документ разметки Extensible Markup Language"
+  }
+]
